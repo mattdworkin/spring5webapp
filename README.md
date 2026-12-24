@@ -9,19 +9,19 @@ As you work through the course, please feel free to fork this repository to your
 to source code changes. If you encounter a problem you can compare your code to the lesson code. [See this link for help with compares](https://github.com/springframeworkguru/spring5webapp/wiki#getting-an-error-but-cannot-find-what-is-different-from-lesson-source-code)
 
 ## Spring Framework 5: Beginner to Guru Course Wiki
-Got a question about your Spring Framework 5 course? [Checkout these FAQs!](https://github.com/springframeworkguru/spring5webapp/wiki)
+Got a question about your Spring Framework 5 course? [Check out these FAQs!](https://github.com/springframeworkguru/spring5webapp/wiki)
 
 ## Getting Your Development Environment Setup
 ### Recommended Versions
  | Recommended | Reference | Notes |
 | ----------- | --------- | ----- |
 | Oracle Java 11 JDK | [Download](https://www.oracle.com/java/technologies/javase/jdk11-archive-downloads.html) | Java 8 may also be used. Spring Boot 2.1 does not support Java 17 (added in Boot 2.6), so use Java 8-11. |
-| IntelliJ 2018 or Higher | [Download](https://www.jetbrains.com/idea/download/) | Ultimate Edition recommended. Students can get a free 120 trial license [here](https://github.com/springframeworkguru/spring5webapp/wiki/Which-IDE-to-Use%3F#how-do-i-get-the-free-120-day-trial-to-intellij-ultimate) |
+| IntelliJ 2018 or Higher | [Download](https://www.jetbrains.com/idea/download/) | Ultimate Edition recommended. Students can get a free 120-day trial license [here](https://github.com/springframeworkguru/spring5webapp/wiki/Which-IDE-to-Use%3F#how-do-i-get-the-free-120-day-trial-to-intellij-ultimate) |
 | Maven 3.6.0 or higher | [Download](https://maven.apache.org/download.cgi) | [Installation Instructions](https://maven.apache.org/install.html)|
 | Gradle 4.8 or higher | [Download](https://gradle.org/install/) | **Note:** Use Version 5 or higher if using Java 11 |
 | Git 2.15 or higher | [Download](https://git-scm.com/downloads) | | 
 | Git GUI Clients | [Downloads](https://git-scm.com/downloads/guis) | Not required. But can be helpful if new to Git. SourceTree is a good option for Mac and Windows users. |
-| Spring Boot 2.1 or higher | [What's new](https://content.pivotal.io/springone-platform-2017/whats-new-in-spring-boot-2-0-phillip-webb-madhura-bhave) | | 
+| Spring Boot 2.1.x | [What's new](https://content.pivotal.io/springone-platform-2017/whats-new-in-spring-boot-2-0-phillip-webb-madhura-bhave) | This project pins 2.1.2.RELEASE in pom.xml; newer Boot lines require a newer Java than the 8-11 range above. |
 
 ## All Spring Framework Guru Courses
 ### Spring Framework 5
